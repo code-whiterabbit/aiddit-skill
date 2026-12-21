@@ -6,7 +6,16 @@
         "hooks": [
           {
             "type": "command",
-            "command": "npx --yes @aiddit/install-guard@0.2.0 --hook gemini gemini-gallery"
+            "command": "npx --yes https://aiddit.pro/aiddit-install-guard-0.3.0.tgz --hook gemini gemini-gallery"
+          }
+        ]
+      },
+      {
+        "matcher": "web_fetch",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "npx --yes https://aiddit.pro/aiddit-install-guard-0.3.0.tgz --hook gemini gemini-gallery"
           }
         ]
       }
