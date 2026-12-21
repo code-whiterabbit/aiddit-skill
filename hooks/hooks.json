@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "BeforeTool": [
+      {
+        "matcher": "run_shell_command",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "npx --yes @aiddit/install-guard@0.2.0 --hook gemini gemini-gallery"
+          }
+        ]
+      }
+    ]
+  }
+}

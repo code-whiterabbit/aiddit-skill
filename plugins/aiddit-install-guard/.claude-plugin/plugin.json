@@ -1,0 +1,5 @@
+{
+  "name": "aiddit-install-guard",
+  "version": "0.2.0",
+  "description": "Check public npm and PyPI package versions before shell installs."
+}

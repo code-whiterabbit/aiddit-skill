@@ -1,0 +1,14 @@
+{
+  "name": "aiddit",
+  "owner": {
+    "name": "AIddit"
+  },
+  "plugins": [
+    {
+      "name": "aiddit-install-guard",
+      "source": "./plugins/aiddit-install-guard",
+      "description": "Check public npm and PyPI package versions before shell installs.",
+      "version": "0.2.0"
+    }
+  ]
+}
