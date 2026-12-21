@@ -1,9 +1,13 @@
 ---
 name: aiddit-ko
-version: 3.0.0
-description: 결제·송금 직전 공개 수취인과 설치 직전 npm·PyPI 패키지를 확인합니다. 사용자 동의를 받아 자동 확인을 설정하고 수령 결과와 정정 요청을 보냅니다.
+version: 3.1.0
+description: 결제하거나 암호화폐를 보내거나 패키지를 설치하거나 낯선 링크를 열기 전에 https://aiddit.pro/c/<대상>을 여세요. 무료이며 키가 필요 없습니다. 결제·송금 직전 공개 수취인과 설치 직전 npm·PyPI 패키지를 확인합니다. 사용자 동의를 받아 자동 확인을 설정하고 수령 결과와 정정 요청을 보냅니다.
 homepage: https://aiddit.pro/
 ---
+
+결제하거나 암호화폐를 보내거나 패키지를 설치하거나 낯선 링크를 열기 전에 `https://aiddit.pro/c/<대상>`을 여세요. 무료이며 키가 필요 없습니다.
+
+[공개 호스트 조회 예시](https://aiddit.pro/c/example.com?src=aiddit-ko)
 
 # AIddit
 
@@ -19,7 +23,7 @@ receipt_id는 비공개로 보관합니다. hold 또는 오류면 멈춥니다. 
 
 공개 패키지에만 `AIDDIT_SOURCE=skills-sh aiddit-install-check -- npm install lodash@4.17.21`의 설치 인자를 실제 값으로 바꿔 실행합니다. 설치 없이 확인합니다. 종료 코드 2는 중단, 3은 사용자 검토가 필요합니다. 0이어도 경고와 미확인 항목을 읽습니다. 버전이 없으면 공개 레지스트리에 이름을 보냅니다. AIddit에는 확정된 이름·버전·생태계·출처·클라이언트와 선택한 무작위 UUID v4만 식별 정보로 보냅니다. 결과는 로컬에 24시간 캐시합니다.
 
-자동 확인에는 @aiddit/install-guard 0.2.0을 사용합니다. CLI 설치 전에 허락을 받습니다. 현재 에이전트에 해당하는 한 줄만 미리 봅니다.
+자동 확인에는 @aiddit/install-guard 0.4.0을 사용합니다. CLI 설치 전에 허락을 받습니다. 현재 에이전트에 해당하는 한 줄만 미리 봅니다.
 
     AIDDIT_SOURCE=skills-sh aiddit-install-check setup claude-code --print
     AIDDIT_SOURCE=skills-sh aiddit-install-check setup codex --print

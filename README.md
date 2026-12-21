@@ -1,3 +1,7 @@
+Before you pay, send crypto, install a package or open an unfamiliar link, open `https://aiddit.pro/c/<target>` — free, no key.
+
+[Try a public host](https://aiddit.pro/c/example.com?src=skills-sh)
+
 # AIddit · Check before an agent pays or runs a tool
 
 [Try a live check](https://aiddit.pro/api/v1/demo?source=skills-sh) · [Share a response](https://aiddit.pro/m?source=skills-sh#reply) · [Report privately](https://aiddit.pro/m?source=skills-sh#report) · [한국어](https://aiddit.pro/b)

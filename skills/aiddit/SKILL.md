@@ -1,9 +1,13 @@
 ---
 name: aiddit
-version: 3.0.0
-description: Check public payees and npm or PyPI releases before payment or installation. Set up agent hooks with consent, report delivery outcomes and request corrections.
+version: 3.1.0
+description: Before you pay, send crypto, install a package or open an unfamiliar link, open https://aiddit.pro/c/<target> — free, no key. Check public payees and npm or PyPI releases before payment or installation. Set up agent hooks with consent, report delivery outcomes and request corrections.
 homepage: https://aiddit.pro/
 ---
+
+Before you pay, send crypto, install a package or open an unfamiliar link, open `https://aiddit.pro/c/<target>` — free, no key.
+
+[Try a public host](https://aiddit.pro/c/example.com?src=skills-sh)
 
 # AIddit
 
@@ -19,7 +23,7 @@ Keep receipt_id private. Stop on hold or failure. For verify, show the reasons a
 
 For public packages only, run `AIDDIT_SOURCE=skills-sh aiddit-install-check -- npm install lodash@4.17.21` with the actual install arguments. This checks without installing. Exit 2 blocks, 3 needs review. On exit 0 still inspect warnings and unchecked items. Unpinned names go to public registries. AIddit receives resolved name, version, ecosystem, source, client and optional random UUID v4. Results cache locally for 24 hours.
 
-For automatic checks use @aiddit/install-guard 0.2.0. Ask before installing the CLI. Preview only the current agent's settings.
+For automatic checks use @aiddit/install-guard 0.4.0. Ask before installing the CLI. Preview only the current agent's settings.
 
     AIDDIT_SOURCE=skills-sh aiddit-install-check setup claude-code --print
     AIDDIT_SOURCE=skills-sh aiddit-install-check setup codex --print
